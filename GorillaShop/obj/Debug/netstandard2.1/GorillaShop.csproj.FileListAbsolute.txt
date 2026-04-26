@@ -1,0 +1,6 @@
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.csproj.AssemblyReference.cache
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.IgnoresAccessChecksTo.cs
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.AssemblyInfoInputs.cache
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.AssemblyInfo.cs
+C:\Users\B58Users\Downloads\GorillaShop-master\GorillaShop-master\GorillaShop\obj\Debug\netstandard2.1\GorillaShop.csproj.CoreCompileInputs.cache
